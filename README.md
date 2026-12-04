@@ -46,7 +46,7 @@ Python 3.10+ · [python-telegram-bot](https://python-telegram-bot.org) 22 (async
 1. **Crea tu bot**: en Telegram habla con [@BotFather](https://t.me/BotFather), usa `/newbot` y copia el token.
 2. **Instala**:
    ```bash
-   git clone https://github.com/vicentemsduoc/bot-telegram-recordatorios.git
+   git clone https://github.com/Vicentemts/bot-telegram-recordatorios.git
    cd bot-telegram-recordatorios
    python -m venv .venv
    source .venv/bin/activate        # En Windows: .venv\Scripts\activate
